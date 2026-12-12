@@ -8,7 +8,7 @@ $env:PYTHONPATH = "src"
 $env:QT_QPA_PLATFORM = "offscreen"
 Invoke-CheckedPython -m pip install -r requirements.lock
 Invoke-CheckedPython -m pip check
-Invoke-CheckedPython -m ruff check src tests --select E9,F63,F7,F82
+Invoke-CheckedPython -m ruff check src tests --select "E9,F63,F7,F82"
 Invoke-CheckedPython -m pytest -q
 Invoke-CheckedPython -m PyInstaller --clean --noconfirm installer/nar_overpowered.spec
 $env:QT_QPA_PLATFORM = "windows"

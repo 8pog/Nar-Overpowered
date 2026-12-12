@@ -1,0 +1,167 @@
+{
+  "app": {
+    "name": "NAR OVERPOWERED",
+    "version": "v2.1.0",
+    "developer": "ABU NAR",
+    "tagline": "OPTIMIZE. CONTROL. DOMINATE.",
+    "secondary_tagline": "YOUR SYSTEM. YOUR RULES."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "performance": "Performance",
+    "profiles": "Profiles",
+    "gaming": "Gaming Mode",
+    "debloater": "Debloater",
+    "ai_manager": "AI Manager",
+    "explorer": "Explorer",
+    "cleaner": "Cleaner",
+    "startup": "Startup",
+    "services": "Services & Processes",
+    "privacy": "Privacy & Security",
+    "recovery": "Recovery",
+    "settings": "Settings",
+    "about": "About"
+  },
+  "topbar": {
+    "search_placeholder": "Search tweaks, pages, actions... (Ctrl+K)",
+    "admin_on": "Administrator",
+    "admin_off": "Standard User",
+    "pending_changes": "{count} Pending",
+    "health_good": "System Healthy",
+    "health_attention": "Attention Needed",
+    "update_available": "Update Available",
+    "up_to_date": "Up to Date",
+    "offline": "Offline Mode",
+    "website": "nar.best"
+  },
+  "common": {
+    "apply": "Apply",
+    "apply_selected": "Apply Selected",
+    "restore": "Restore",
+    "restore_all": "Restore All",
+    "undo": "Undo Last",
+    "scan": "Scan",
+    "rescan": "Rescan",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "close": "Close",
+    "save": "Save",
+    "export": "Export",
+    "import": "Import",
+    "unavailable": "Unavailable",
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "unsupported": "Unsupported",
+    "not_installed": "Not Installed",
+    "managed_by_org": "Managed by Organization",
+    "restart_required": "Restart Required",
+    "unknown": "Unknown",
+    "risk_safe": "Safe",
+    "risk_low": "Low Risk",
+    "risk_moderate": "Moderate Risk",
+    "risk_high": "High Risk",
+    "risk_protected": "Protected",
+    "priv_standard": "Standard User",
+    "priv_admin": "Requires Admin",
+    "reversible": "Reversible",
+    "irreversible": "Irreversible"
+  },
+  "dashboard": {
+    "title": "System Overview",
+    "subtitle": "Real-time hardware telemetry, health checks, and quick controls",
+    "quick_scan": "Quick Scan",
+    "quick_scan_desc": "Read-only inspection of system posture, startup load, and recoverable cache.",
+    "cpu": "CPU",
+    "gpu": "GPU",
+    "memory": "Memory",
+    "storage": "Storage",
+    "os_info": "Windows & Uptime",
+    "power_battery": "Power & Battery",
+    "health_title": "System Health Checks",
+    "recent_changes": "Recent NAR Changes",
+    "snapshots": "Recovery Snapshots",
+    "quick_actions": "Quick Launch"
+  },
+  "performance": {
+    "title": "System Performance Center",
+    "subtitle": "Documented, reversible Windows performance and responsiveness controls",
+    "power_plan": "Active Power Plan",
+    "benefit": "Expected Benefit",
+    "disadvantage": "Potential Trade-off",
+    "justification": "Technical Source",
+    "builds": "Supported Builds"
+  },
+  "profiles": {
+    "title": "Optimization Profiles",
+    "subtitle": "Preview every exact change before execution. Selecting a profile never modifies Windows silently.",
+    "preview_changes": "Proposed Changes",
+    "apply_profile": "Review & Apply Profile",
+    "import_profile": "Import JSON Profile",
+    "export_profile": "Export Custom Profile"
+  },
+  "gaming": {
+    "title": "NAR Gaming Mode",
+    "subtitle": "Frame-time stability, allowlisted background management, and automatic post-session restoration",
+    "select_game": "Game Profile",
+    "exe_path": "Executable Path",
+    "allowlist": "Protected Allowlist (Never Suspended)",
+    "start_session": "Activate Gaming Mode",
+    "end_session": "End Session & Restore",
+    "session_active": "Gaming Session Active",
+    "benchmark_import": "Import Benchmark Log (CSV/JSON)",
+    "no_fps_claim": "NAR Gaming Mode reduces background interference without modifying game files, memory, or anti-cheat."
+  },
+  "debloater": {
+    "title": "Bloatware Remover",
+    "subtitle": "Exact package-identity removal with current-user default and post-removal verification",
+    "search": "Search packages by name or publisher...",
+    "scope_user": "Current User (Safe Default)",
+    "scope_all": "All Users & Provisioned (Requires Admin + Confirmation)",
+    "remove_selected": "Remove Selected",
+    "reinstall_hint": "Reinstall via Microsoft Store or winget when available."
+  },
+  "ai_manager": {
+    "title": "Windows AI & Privacy Manager",
+    "subtitle": "Policy-validated controls with build detection and protected accessibility features",
+    "accessibility_notice": "Accessibility features (such as Voice Access) are kept separate and protected from bulk AI disabling."
+  },
+  "explorer": {
+    "title": "File Explorer Configuration",
+    "subtitle": "Documented shell preferences with visual layout preview and safe Explorer restart",
+    "restart_explorer": "Restart Explorer",
+    "restart_warning": "Restarting File Explorer will close open folder windows and may interrupt active file transfers. Continue?"
+  },
+  "cleaner": {
+    "title": "Safe System Cleaner",
+    "subtitle": "Scan, preview, and clean verified temporary/cache paths. Never touches personal files, Event Logs, or Prefetch.",
+    "scan_now": "Scan Recoverable Storage",
+    "clean_selected": "Clean Selected Categories",
+    "reclaimed": "Actual Reclaimed Storage"
+  },
+  "startup": {
+    "title": "Startup Manager",
+    "subtitle": "Reversible control over user and machine startup entries with signature & publisher inspection"
+  },
+  "services": {
+    "title": "Services & Process Inspector",
+    "subtitle": "Read-only by default. Critical networking, audio, security, update, and anti-cheat services are protected.",
+    "tab_processes": "Running Processes",
+    "tab_services": "Windows Services"
+  },
+  "privacy": {
+    "title": "Privacy & Security Center",
+    "subtitle": "Privacy preferences separated from read-only Windows security posture checks"
+  },
+  "recovery": {
+    "title": "Backup & Recovery Engine",
+    "subtitle": "Atomic pre-modification snapshots capturing exact original registry, service, and power-plan states"
+  },
+  "settings": {
+    "title": "Application Settings",
+    "subtitle": "Appearance, language, motion, audio, monitoring cadence, safety, and updates"
+  },
+  "about": {
+    "title": "About NAR OVERPOWERED",
+    "subtitle": "Part of the ABU NAR Digital Experience"
+  }
+}
